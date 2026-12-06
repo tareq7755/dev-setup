@@ -7,6 +7,8 @@ theme = Clear Dark
 macos-titlebar-style = tabs
 background-opacity = 0.90
 background-blur = 20
+# Brighten text too close to the background (e.g. Claude Code's gray hints). 1 = off, 4.5 = stronger.
+minimum-contrast = 3
 cursor-style = block
 cursor-style-blink = false
 shell-integration-features = no-cursor,sudo,title
