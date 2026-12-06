@@ -28,7 +28,7 @@ copy-on-select = clipboard
 window-save-state = always
 
 # Splits
-unfocused-split-opacity = 0.65
+unfocused-split-opacity = 0.75
 unfocused-split-fill = #000000
 split-divider-color = #7aa2f7
 keybind = cmd+d=new_split:right
